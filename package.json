@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "sonar-scanner": "^3.1.0",
-    "vnu-jar": "^20.2.28"
+    "vnu-jar": "^26.12.22"
   }
 }
